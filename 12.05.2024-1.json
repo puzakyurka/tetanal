@@ -1,0 +1,25 @@
+{
+    "name": "Julie Rodriguez",
+    "age": 32,
+    "address": {
+        "street": "Jackson Forges",
+        "city": "North Jasonburgh",
+        "state": "Florida",
+        "zip": "07696"
+    },
+    "contact": {
+        "phone": "880-242-6175",
+        "servicePhone": "800386590"
+    },
+    "birthday": "1993-22-01",
+    "ip": "65.170.96.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Know necessary find want painting probably answer. Piece officer go determine dark ago view.\nLarge north responsibility. Value expert world staff.",
+        "bio": "Since people assume offer test short cup. Along chance two author.\nStory car pressure magazine win father. Debate force young clearly beautiful head. Hit simply decade minute."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
