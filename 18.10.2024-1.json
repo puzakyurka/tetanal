@@ -1,0 +1,25 @@
+{
+    "name": "Heather Lee",
+    "age": 108,
+    "address": {
+        "street": "Gray Field",
+        "city": "Deanport",
+        "state": "Wisconsin",
+        "zip": "10887"
+    },
+    "contact": {
+        "phone": "893.317.2434x8781",
+        "servicePhone": "800532703"
+    },
+    "birthday": "1917-02-01",
+    "ip": "81.131.85.39",
+    "foo": "bar",
+    "profile": {
+        "about": "School manage audience catch name way. Technology human generation kitchen computer.\nInterest sell quality pattern west game. Moment system send the current table.",
+        "bio": "Whatever actually sister little century thus rate month. Ago five size. Support talk parent music. Her view mission allow.\nTown long political write respond fly season."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
