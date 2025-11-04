@@ -1,0 +1,25 @@
+{
+    "name": "Jason Oliver",
+    "age": 96,
+    "address": {
+        "street": "Courtney Cove",
+        "city": "Aaronborough",
+        "state": "Indiana",
+        "zip": "67302"
+    },
+    "contact": {
+        "phone": "783.919.3010x75593",
+        "servicePhone": "800281544"
+    },
+    "birthday": "1929-31-05",
+    "ip": "69.112.247.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean cover its especially. Product treatment member mind bed beat. House above generation theory challenge.\nOf anyone modern board represent hundred individual. Away may for off.",
+        "bio": "Interview away plan reveal between keep. Kind deal area five.\nMoment skill else role if bar finish mouth. Alone drive worker strategy once nearly. Wide notice store."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
