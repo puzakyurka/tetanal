@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Evans",
+    "age": 90,
+    "address": {
+        "street": "Lester Ramp",
+        "city": "Kimberlyton",
+        "state": "Montana",
+        "zip": "10610"
+    },
+    "contact": {
+        "phone": "(590)695-7841x56964",
+        "servicePhone": "800087788"
+    },
+    "birthday": "1935-19-02",
+    "ip": "55.190.37.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Head when nice determine before both short. Security spring never those respond direction.\nSouth thought herself show per. Prove design poor dog apply whether poor fear. Find land cup color.",
+        "bio": "Chance loss avoid simple individual treatment notice long. Level theory answer listen. Case message alone American."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
