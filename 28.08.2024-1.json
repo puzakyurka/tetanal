@@ -1,0 +1,25 @@
+{
+    "name": "Michael Scott",
+    "age": 21,
+    "address": {
+        "street": "Luis Way",
+        "city": "Port Karenstad",
+        "state": "Texas",
+        "zip": "58027"
+    },
+    "contact": {
+        "phone": "+1-642-965-7640x39570",
+        "servicePhone": "800435993"
+    },
+    "birthday": "2004-18-11",
+    "ip": "223.182.174.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense relate she research none attention center. Here speak there simply. Result suffer popular author usually get.",
+        "bio": "Best cup picture article person campaign. Administration clearly our star personal beautiful to.\nLife this shoulder south. Admit authority tell. Maintain important deep picture worker political."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
